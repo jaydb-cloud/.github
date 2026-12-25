@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 392" width="1200" height="392" role="img" aria-label="Delete the backend. Keep the app. Comparison of removed server infrastructure versus shipping static files with jaydb.">
+  <!-- Deep cobalt raised band -->
+  <rect x="1.5" y="1.5" width="1197" height="389" rx="12" fill="#0e2f6a" stroke="#f6f9ff" stroke-opacity="0.38" stroke-width="1.5" />
+
+  <!-- Eyebrow mint stamp -->
+  <rect x="36" y="28" width="90" height="24" rx="4" fill="#7ce8c8" stroke="#09214d" stroke-width="1.5" />
+  <text x="81" y="44" text-anchor="middle" fill="#09214d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="0.6">THE SHIFT</text>
+
+  <text x="142" y="47" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.6">Delete the backend. Keep the app.</text>
+
+  <!-- ==================== LEFT CARD: WHAT YOU NO LONGER RUN ==================== -->
+  <rect x="36" y="72" width="582" height="288" rx="10" fill="#09214d" stroke="#f6f9ff" stroke-opacity="0.42" stroke-width="1.5" />
+
+  <!-- X icon + heading -->
+  <g transform="translate(60, 96)" fill="none" stroke="#ffb3a8" stroke-width="2" stroke-linecap="round">
+    <path d="M2 2l10 10M12 2L2 12" />
+  </g>
+  <text x="82" y="108" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">What you no longer run</text>
+
+  <!-- Row 1 -->
+  <text x="60" y="142" fill="#ffb3a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-decoration="line-through" text-decoration-color="#ffb3a8">Auth service</text>
+  <text x="232" y="142" fill="#7ce8c8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">→  per-tenant OIDC issuer, built in</text>
+  <line x1="60" y1="155" x2="594" y2="155" stroke="#f6f9ff" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Row 2 -->
+  <text x="60" y="178" fill="#ffb3a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-decoration="line-through" text-decoration-color="#ffb3a8">Session store</text>
+  <text x="232" y="178" fill="#7ce8c8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">→  each browser holds its own token</text>
+  <line x1="60" y1="191" x2="594" y2="191" stroke="#f6f9ff" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Row 3 -->
+  <text x="60" y="214" fill="#ffb3a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-decoration="line-through" text-decoration-color="#ffb3a8">API server &amp; routes</text>
+  <text x="232" y="214" fill="#7ce8c8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">→  browser calls the data plane directly</text>
+  <line x1="60" y1="227" x2="594" y2="227" stroke="#f6f9ff" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Row 4 -->
+  <text x="60" y="250" fill="#ffb3a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-decoration="line-through" text-decoration-color="#ffb3a8">ORM &amp; migrations</text>
+  <text x="232" y="250" fill="#7ce8c8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">→  write-to-exist JSON documents</text>
+  <line x1="60" y1="263" x2="594" y2="263" stroke="#f6f9ff" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Row 5 -->
+  <text x="60" y="286" fill="#ffb3a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-decoration="line-through" text-decoration-color="#ffb3a8">Connection pool</text>
+  <text x="232" y="286" fill="#7ce8c8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">→  stateless HTTP, nothing to exhaust</text>
+  <line x1="60" y1="299" x2="594" y2="299" stroke="#f6f9ff" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Row 6 -->
+  <text x="60" y="322" fill="#ffb3a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" text-decoration="line-through" text-decoration-color="#ffb3a8">Server deploy pipeline</text>
+  <text x="232" y="322" fill="#7ce8c8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">→  push static files to any CDN</text>
+
+  <!-- ==================== RIGHT CARD: WHAT'S LEFT TO SHIP ==================== -->
+  <rect x="642" y="72" width="522" height="288" rx="10" fill="#09214d" stroke="#7ce8c8" stroke-width="1.75" />
+
+  <!-- Check icon + heading -->
+  <g transform="translate(666, 96)" fill="none" stroke="#7ce8c8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1.5 7.5L5.5 11.5L13.5 2.5" />
+  </g>
+  <text x="690" y="108" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">What's left to ship</text>
+
+  <!-- File chips -->
+  <rect x="666" y="128" width="104" height="30" rx="4" fill="#07193b" stroke="#f6f9ff" stroke-opacity="0.42" stroke-width="1" />
+  <text x="718" y="147.5" text-anchor="middle" fill="#7ce8c8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600">index.html</text>
+
+  <rect x="780" y="128" width="76" height="30" rx="4" fill="#07193b" stroke="#f6f9ff" stroke-opacity="0.42" stroke-width="1" />
+  <text x="818" y="147.5" text-anchor="middle" fill="#7ce8c8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600">app.js</text>
+
+  <rect x="866" y="128" width="104" height="30" rx="4" fill="#07193b" stroke="#f6f9ff" stroke-opacity="0.42" stroke-width="1" />
+  <text x="918" y="147.5" text-anchor="middle" fill="#7ce8c8" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600">styles.css</text>
+
+  <!-- Prose -->
+  <text x="666" y="188" fill="#e0ebff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">A folder of static files and a jaydb tenant. Drop it on GitHub</text>
+  <text x="666" y="210" fill="#e0ebff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">Pages, S3, Netlify, or Cloudflare — anywhere that serves files.</text>
+  <text x="666" y="232" fill="#e0ebff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">Nothing to keep running, nothing to autoscale, nothing to page</text>
+  <text x="666" y="254" fill="#e0ebff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14">you at 3 a.m.</text>
+
+  <!-- Mini divider + footnote matching jaydb.com -->
+  <line x1="666" y1="280" x2="1140" y2="280" stroke="#f6f9ff" stroke-opacity="0.22" stroke-width="1" />
+  <text x="666" y="308" fill="#c3d8ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">"Serverless" functions still boot a server for each request.</text>
+  <text x="666" y="328" fill="#c3d8ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">This has no server at all — the only always-on thing is jaydb,</text>
+  <text x="666" y="346" fill="#c3d8ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5">and you don't run that either.</text>
+</svg>
